@@ -1,0 +1,68 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 11pt;
+    margin-left: 2em;
+    margin-right: 2em;
+}
+h1 {
+    color: mediumpurple;
+}
+table {
+    border: 1px solid black;
+    border-collapse: collapse;
+    margin-bottom: 1em;
+}
+th, td {
+    border: 1px solid black;
+    text-align: left;
+    padding: 0.5em;
+}
+#quantity {
+    width: 2em;
+    margin-left: 0;
+    margin-bottom: 0;
+}
+form {
+    margin-bottom: 0.5em;
+}
+label {
+    float: left;
+    width: 6em;
+    margin-bottom: 0.5em;
+}
+input[type="text"], input[type="email"], input[type="date"] {
+    width: 15em;
+    margin-left: 0.5em;
+    margin-bottom: 0.5em;
+}
+br {
+    clear: both;
+}
+
+.radio-group {
+    display: flex;
+    flex-direction: row;
+}
+
+.radio-item {
+    display: flex;
+    align-items: center;
+}
+
+/*.select-box {*/
+/*    width: 15em;*/
+/*    margin-left: 10em;*/
+/*    margin-bottom: 0.5em;*/
+/*}*/
+
+.pad_top {
+    padding-top: 0.25em;
+}
+
+.margin_left {
+    margin-left: 0.5em;
+}
+
+.inline-form {
+    margin-bottom: 0;
+}
